@@ -1,0 +1,6 @@
+Customer customer =
+session.createQuery(
+"from Customer where email=:email",
+Customer.class)
+.setParameter("email", email)
+.uniqueResult();
